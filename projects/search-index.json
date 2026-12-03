@@ -115,8 +115,28 @@
       },
       {
         "kind": "limitations",
-        "text": "I’m refining physical accuracy using measured shock and tire specifications, improving numerical mass and inertia, and extending validation to more demanding driving and impact conditions. The current build provides a working foundation for that development; correlation with the real vehicle remains ongoing.",
+        "text": "I’m testing how the single rear brake disc on the shared gearbox output behaves through a stop. A physical comparison is still ahead. I want to drive the real Mochi over a measured bump and replay it in BeamNG, then compare wheel speeds, suspension travel and chassis motion on the same timeline.",
         "url": "/construction/beamng-cad/#remaining-validation"
+      },
+      {
+        "kind": "validation",
+        "text": "Both front wheels dropped farther than predicted. Three seconds after launch, the front-left wheel had dropped 67.1 mm from its starting position in BeamNG. The reference predicted it would rise 6.8 mm. That gives the 74 mm gap in the film. The front-right gap was 80 mm at the same instant.",
+        "url": "/construction/beamng-cad/#whoops-travel"
+      },
+      {
+        "kind": "validation",
+        "text": "Bench test. I changed the stiffness of the rear-left upright while keeping its mass and mounting points fixed. Applying the same tilting moment produced 73% less unintended steering in the trial.",
+        "url": "/construction/beamng-cad/#upright-test"
+      },
+      {
+        "kind": "validation",
+        "text": "Cornering. With the trial upright, the car tracked 23 mm closer to the predicted path turning right and 43 mm farther away turning left. I ran each direction twice with the same steering input.",
+        "url": "/construction/beamng-cad/#turn-path"
+      },
+      {
+        "kind": "validation",
+        "text": "Braking. The peak front-left wheel load difference between setups reached 343 N in straight braking. My limit for the change was 200 N. I kept the original setup.",
+        "url": "/construction/beamng-cad/#brake-load"
       },
       {
         "kind": "validation",

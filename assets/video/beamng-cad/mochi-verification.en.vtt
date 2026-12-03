@@ -1,0 +1,137 @@
+WEBVTT
+
+1
+00:00:00.060 --> 00:00:04.276
+I automated putting our Baja vehicles into BeamNG straight from the SolidWorks assembly.
+
+2
+00:00:04.350 --> 00:00:04.674
+Why?
+
+3
+00:00:04.790 --> 00:00:09.979
+So drivers can find the limit and feel it slide without risking themselves or the car.
+
+4
+00:00:10.120 --> 00:00:12.715
+In BeamNG’s soft-body model, the points carry mass.
+
+5
+00:00:12.945 --> 00:00:15.215
+The beams between them stretch and compress.
+
+6
+00:00:15.445 --> 00:00:20.634
+Hit a bump and those forces travel from the wheel through the suspension into the frame.
+
+7
+00:00:21.120 --> 00:00:23.715
+Our engineers already know the car in SolidWorks.
+
+8
+00:00:23.910 --> 00:00:28.451
+They start by tagging which bodies belong together, like the tubes in this wishbone.
+
+9
+00:00:28.646 --> 00:00:31.890
+You can do that without learning to build a simulator.
+
+10
+00:00:32.076 --> 00:00:36.292
+The generator wraps the frame tubes to work out what’s inside and outside.
+
+11
+00:00:36.410 --> 00:00:42.896
+It projects a simpler shell back onto the CAD, puts beams along its edges, then braces it from the inside.
+
+12
+00:00:43.014 --> 00:00:45.933
+That gives BeamNG a frame it can actually flex.
+
+13
+00:00:46.120 --> 00:00:49.363
+A frame can look right and still be too stiff.
+
+14
+00:00:49.593 --> 00:00:54.782
+We fit node masses to the CAD mass distribution, then tune beam stiffness against known loads.
+
+15
+00:00:55.012 --> 00:00:59.553
+In twist, the fitted frame comes within about six percent of the CAD target.
+
+16
+00:01:00.120 --> 00:01:02.715
+The template describes how a double wishbone moves.
+
+17
+00:01:02.910 --> 00:01:07.775
+The pivots come from your own CAD, so the arms take on your car’s dimensions.
+
+18
+00:01:07.971 --> 00:01:10.890
+Here’s the front left corner cycling through its travel.
+
+19
+00:01:11.120 --> 00:01:13.390
+Those are the groups we tagged earlier.
+
+20
+00:01:13.620 --> 00:01:20.431
+Once the joints and physical inputs are defined, the add-in can compile them into a mod you can load and drive.
+
+21
+00:01:21.120 --> 00:01:24.688
+My reduced-order four-wheel model uses chassis mass and inertia from CAD.
+
+22
+00:01:24.806 --> 00:01:27.077
+Each wheel can rise, fall and spin.
+
+23
+00:01:27.196 --> 00:01:28.817
+CAD linkages set shock length.
+
+24
+00:01:28.936 --> 00:01:31.531
+Spring, damper and tire forces drive the motion.
+
+25
+00:01:31.650 --> 00:01:35.866
+I use that to check the automatic tune without building another driving simulator.
+
+26
+00:01:36.100 --> 00:01:37.073
+It’s getting closer.
+
+27
+00:01:37.300 --> 00:01:38.922
+Watch the front left wheel.
+
+28
+00:01:39.200 --> 00:01:41.795
+For stretches it follows the prediction pretty well.
+
+29
+00:01:42.000 --> 00:01:45.568
+Three seconds in, though, it’s about seventy-four millimetres lower than expected.
+
+30
+00:01:45.680 --> 00:01:48.923
+That’s one part of the ride I’m still working on.
+
+31
+00:01:49.120 --> 00:01:52.363
+Thanks to BeamNG for the convenient API and tech licence.
+
+32
+00:01:52.593 --> 00:01:54.539
+I can run high-fidelity tests faster.
+
+33
+00:01:54.769 --> 00:01:59.634
+Once the baseline’s closer, I’d like to replay a real bump in the digital twin.
+
+34
+00:01:59.864 --> 00:02:06.351
+Then we can compare wheel speeds, suspension travel and chassis motion with what we measure on the UBC Baja car.

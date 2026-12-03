@@ -3418,6 +3418,7 @@ ul.gearList.gearList--poster{
 .beamngDetail .beamngHero{
   aspect-ratio: auto;
 }
+.beamngDetail .beamngHero video,
 .beamngDetail .beamngHero img,
 .beamngMedia img{
   display: block;

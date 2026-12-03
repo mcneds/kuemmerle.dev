@@ -3,20 +3,20 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>BeamNG.cad — From SolidWorks to a Tuned Vehicle | kuemmerle.dev</title>
-  <meta name="description" content="A SolidWorks-to-BeamNG pipeline for Baja SAE, now producing a complete, tuned development vehicle with automated motion and suspension testing.">
+  <title>BeamNG.cad — Testing UBC Baja’s Mochi from SolidWorks to BeamNG | kuemmerle.dev</title>
+  <meta name="description" content="Watch UBC Baja’s Mochi go from SolidWorks to BeamNG, then see how its wheel travel, cornering and braking compare with the engineering targets.">
   <link rel="canonical" href="https://kuemmerle.dev/construction/beamng-cad/" />
   <meta name="robots" content="index,follow,max-image-preview:large" />
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="kuemmerle.dev">
-  <meta property="og:title" content="BeamNG.cad — From SolidWorks to a Tuned Vehicle | kuemmerle.dev">
-  <meta property="og:description" content="A SolidWorks-to-BeamNG pipeline for Baja SAE, now producing a complete, tuned development vehicle with automated motion and suspension testing.">
+  <meta property="og:title" content="BeamNG.cad — Testing UBC Baja’s Mochi from SolidWorks to BeamNG | kuemmerle.dev">
+  <meta property="og:description" content="Watch UBC Baja’s Mochi go from SolidWorks to BeamNG, then see how its wheel travel, cornering and braking compare with the engineering targets.">
   <meta property="og:url" content="https://kuemmerle.dev/construction/beamng-cad/">
-  <meta property="og:image" content="https://kuemmerle.dev/assets/images/BeamNG.cad/motion-mass16-rendered-20261012.png">
+  <meta property="og:image" content="https://kuemmerle.dev/assets/images/BeamNG.cad/mochi-verification.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="BeamNG.cad — From SolidWorks to a Tuned Vehicle | kuemmerle.dev">
-  <meta name="twitter:description" content="A SolidWorks-to-BeamNG pipeline for Baja SAE, now producing a complete, tuned development vehicle with automated motion and suspension testing.">
-  <meta name="twitter:image" content="https://kuemmerle.dev/assets/images/BeamNG.cad/motion-mass16-rendered-20261012.png">
+  <meta name="twitter:title" content="BeamNG.cad — Testing UBC Baja’s Mochi from SolidWorks to BeamNG | kuemmerle.dev">
+  <meta name="twitter:description" content="Watch UBC Baja’s Mochi go from SolidWorks to BeamNG, then see how its wheel travel, cornering and braking compare with the engineering targets.">
+  <meta name="twitter:image" content="https://kuemmerle.dev/assets/images/BeamNG.cad/mochi-verification.jpg">
   <link rel="stylesheet" href="/style.css" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
@@ -54,54 +54,93 @@
   <main class="page">
     <section class="contentSection projectDetail beamngDetail">
       <p class="projectDetailBack"><a href="/construction/">Back to Under Construction</a></p>
-      <h1>BeamNG.cad — From SolidWorks to a Tuned Vehicle</h1>
-      <p class="muted">I’m developing a repeatable SolidWorks-to-BeamNG workflow for our Baja SAE team. The pipeline now produces a complete, drivable vehicle, and we’ve reached a well-tuned development build through iterative testing of its structure, suspension, steering, and drivetrain.</p>
+      <h1>BeamNG.cad — Testing UBC Baja’s Mochi from SolidWorks to BeamNG</h1>
+      <p class="muted">I built BeamNG.cad so our UBC Baja SAE team could drive each revision of Mochi using the same SolidWorks assembly we use to design it. Getting the car onto a trail was the first milestone. Now I’m testing which setup changes the simulation can predict.</p>
       <p class="projectDetailBack"><a href="https://beamng-cad.mcneds.dev/">BeamNG.cad project wiki</a></p>
 
       <article class="projectEntry projectEntry--detail">
         <div class="projectEntryHead">
           <div>
-            <h2 class="projectEntryTitle">A Repeatable Simulation Workflow for Baja SAE</h2>
-            <p class="projectEntryType">Complete vehicle generated; tuning milestone reached · October 2026</p>
+            <h2 class="projectEntryTitle">Building and testing the digital car</h2>
+            <p class="projectEntryType">Vehicle development and verification · December 2026</p>
           </div>
           <span class="projectEntryBadge">In progress</span>
         </div>
 
         <figure class="projectEntryHero beamngHero">
-          <img src="/assets/images/BeamNG.cad/motion-mass16-rendered-20261012.png" width="1280" height="720" alt="Complete CAD-derived Baja SAE development vehicle in BeamNG, showing the tubular frame, body panels, drivetrain, wheels, and red coilover springs.">
-          <figcaption>A complete CAD-derived development vehicle in BeamNG during the October tuning iterations.</figcaption>
+          <video controls playsinline preload="none" width="1280" height="720" poster="/assets/images/BeamNG.cad/mochi-verification.jpg" aria-label="From SolidWorks to BeamNG, narrated project film">
+            <source src="/assets/video/beamng-cad/mochi-verification.mp4" type="video/mp4">
+            <track kind="captions" src="/assets/video/beamng-cad/mochi-verification.en.vtt" srclang="en" label="English">
+            <a href="/assets/video/beamng-cad/mochi-verification.mp4">Open the project film</a>
+          </video>
+          <figcaption>In this 2 min 7 s film, I take Mochi from tagged wishbones in SolidWorks to a full-width bump test in BeamNG.drive.</figcaption>
         </figure>
 
         <div class="projectEntryBody">
           <section class="projectEntryPanel">
-            <h3>Problem</h3>
+            <h3>Why I built it</h3>
             <p>As our vehicle designs evolve, rebuilding a simulation by hand takes time and specialist knowledge. Student turnover makes that expertise difficult to retain. My goal is to make CAD-to-simulation preparation repeatable so future team members can continue using and improving the workflow.</p>
           </section>
           <section class="projectEntryPanel">
-            <h3>Solution</h3>
+            <h3>How the car gets built</h3>
             <p id="contribution" data-project-fact="role">I built a SolidWorks add-in in C#, supported by Python geometry, calibration, and vehicle-generation tools. It captures selected CAD components, material properties, and reviewed joint definitions, generates the BeamNG physics structure, connects the visible geometry, and packages the vehicle as a mod.</p>
-            <p>The workflow now covers the frame, suspension linkages, steering, wheels, drivetrain, and component mounts. Automated tests record vehicle motion and compare suspension behavior with the source CAD geometry, helping identify where the generated model needs refinement.</p>
+            <p>The frame generator fits node masses to the CAD mass distribution and tunes beam stiffness against known loads. In the torsion check shown in the film, the generated frame came within about 6% of the CAD target. For the suspension, the template defines the mechanism and the assembly supplies the pivot locations.</p>
           </section>
         </div>
 
         <div class="projectEntryBody">
           <section class="projectEntryPanel">
-            <h3>Current Milestone</h3>
-            <p>The pipeline has progressed from importing a frame to producing a tuned vehicle that can be driven and evaluated in BeamNG.</p>
+            <h3>From driving to measuring</h3>
+            <p>The October build established that Mochi could run under its own power. I now compare the driving model with a separate four-wheel model that uses chassis mass, inertia and suspension geometry from CAD.</p>
             <ul>
-              <li>Complete vehicle generation and standalone mod packaging from reviewed CAD inputs.</li>
               <li id="steady-speed-test" data-project-fact="validation">Repeated tests held 18, 36, and 54 km/h without broken beams or reported instability.</li>
               <li>Controlled suspension loading demonstrated recovery after release, providing measurable evidence alongside driving feedback.</li>
             </ul>
           </section>
           <section class="projectEntryPanel">
             <h3>Next Steps</h3>
-            <p id="remaining-validation" data-project-fact="limitations">I’m refining physical accuracy using measured shock and tire specifications, improving numerical mass and inertia, and extending validation to more demanding driving and impact conditions. The current build provides a working foundation for that development; correlation with the real vehicle remains ongoing.</p>
+            <p id="remaining-validation" data-project-fact="limitations">I’m testing how the single rear brake disc on the shared gearbox output behaves through a stop. A physical comparison is still ahead. I want to drive the real Mochi over a measured bump and replay it in BeamNG, then compare wheel speeds, suspension travel and chassis motion on the same timeline.</p>
           </section>
         </div>
 
+        <section class="beamngProgress" aria-labelledby="ride-test">
+          <h3 id="ride-test">Where the ride model diverges</h3>
+          <div class="beamngEvidence">
+            <figure class="projectEntryPanel beamngMedia">
+              <a href="/assets/images/BeamNG.cad/mochi-whoops.jpg" aria-label="Enlarge figure: Front-left wheel travel in BeamNG and the CAD-based reference over two 120 mm crests.">
+                <img src="/assets/images/BeamNG.cad/mochi-whoops.jpg" width="1280" height="720" loading="lazy" alt="Front-left wheel travel in BeamNG and the CAD-based reference over two 120 mm crests.">
+              </a>
+              <figcaption id="whoops-travel" data-project-fact="validation"><strong>Both front wheels dropped farther than predicted.</strong> Three seconds after launch, the front-left wheel had dropped 67.1 mm from its starting position in BeamNG. The reference predicted it would rise 6.8 mm. That gives the 74 mm gap in the film. The front-right gap was 80 mm at the same instant.</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="beamngProgress" aria-labelledby="upright-trial">
+          <h3 id="upright-trial">Why I kept the original rear upright</h3>
+          <div class="beamngEvidence">
+            <figure class="projectEntryPanel beamngMedia">
+              <a href="/assets/images/BeamNG.cad/01-upright-coupling.png" aria-label="Enlarge figure: Original and trial rear-left uprights under the same tilting load.">
+                <img src="/assets/images/BeamNG.cad/01-upright-coupling.png" width="1920" height="1080" loading="lazy" alt="Original and trial rear-left uprights under the same tilting load.">
+              </a>
+              <figcaption id="upright-test" data-project-fact="validation"><strong>Bench test.</strong> I changed the stiffness of the rear-left upright while keeping its mass and mounting points fixed. Applying the same tilting moment produced 73% less unintended steering in the trial.</figcaption>
+            </figure>
+            <figure class="projectEntryPanel beamngMedia">
+              <a href="/assets/images/BeamNG.cad/02-turn-path.png" aria-label="Enlarge figure: Change in lateral path error for right and left turns at 6 m/s.">
+                <img src="/assets/images/BeamNG.cad/02-turn-path.png" width="1920" height="1080" loading="lazy" alt="Change in lateral path error for right and left turns at 6 m/s.">
+              </a>
+              <figcaption id="turn-path" data-project-fact="validation"><strong>Cornering.</strong> With the trial upright, the car tracked 23 mm closer to the predicted path turning right and 43 mm farther away turning left. I ran each direction twice with the same steering input.</figcaption>
+            </figure>
+            <figure class="projectEntryPanel beamngMedia">
+              <a href="/assets/images/BeamNG.cad/03-braking-load.png" aria-label="Enlarge figure: Peak change in front-left wheel load under braking against the 200 N test limit.">
+                <img src="/assets/images/BeamNG.cad/03-braking-load.png" width="1920" height="1080" loading="lazy" alt="Peak change in front-left wheel load under braking against the 200 N test limit.">
+              </a>
+              <figcaption id="brake-load" data-project-fact="validation"><strong>Braking.</strong> The peak front-left wheel load difference between setups reached 343 N in straight braking. My limit for the change was 200 N. I kept the original setup.</figcaption>
+            </figure>
+          </div>
+        </section>
+
         <section class="beamngProgress" aria-labelledby="beamng-progress-title">
-          <h3 id="beamng-progress-title">From CAD Setup to Measured Behavior</h3>
+          <h3 id="beamng-progress-title">Earlier checks · October 2026</h3>
           <div class="beamngEvidence">
             <figure class="projectEntryPanel beamngMedia">
               <a href="/assets/images/BeamNG.cad/joints-workspace.png" aria-label="View the joint-authoring interface at full size">

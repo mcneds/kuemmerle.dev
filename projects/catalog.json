@@ -818,12 +818,12 @@
         "newTab": true
       }
     ],
-    "title": "BeamNG.cad — From SolidWorks to a Tuned Vehicle",
-    "hero": "/assets/images/BeamNG.cad/motion-mass16-rendered-20261012.png",
+    "title": "BeamNG.cad — Testing UBC Baja’s Mochi from SolidWorks to BeamNG",
+    "hero": "/assets/images/BeamNG.cad/mochi-verification.jpg",
     "heroAspect": "16 / 9",
-    "alt": "Complete CAD-derived Baja SAE development vehicle in BeamNG, with frame, body panels, drivetrain, wheels, and coilover suspension.",
+    "alt": "Mochi as a SolidWorks assembly and driving over an off-road trail in BeamNG.",
     "problem": "As our Baja SAE vehicle designs evolve, rebuilding a simulation by hand takes time and specialist knowledge. Student turnover makes that expertise difficult to retain, so the workflow needs to be repeatable for future team members.",
-    "solution": "I built a C# SolidWorks add-in with Python geometry, calibration, and vehicle-generation tools. The pipeline now produces a complete, drivable vehicle, with a well-tuned development build reached through iterative testing of its structure, suspension, steering, and drivetrain. Automated tests compare motion with the source CAD geometry; physical correlation with the real vehicle remains ongoing.",
+    "solution": "My SolidWorks add-in turns reviewed CAD geometry, mass properties and joints into a drivable BeamNG vehicle. I use a separate four-wheel model to check the result. In a two-bump test, both front wheels dropped farther than predicted. A follow-up suspension trial improved the right turn but worsened the left, so I kept the original setup.",
     "tags": [
       "Baja SAE",
       "BeamNG",
