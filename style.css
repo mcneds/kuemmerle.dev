@@ -158,8 +158,12 @@ body{
 }
 
 .tile[data-section="construction"]{
-  --tile-image: url("/assets/images/underConstruction.jpg");
-  --tile-focus: center 44%;
+  --tile-image: url("/assets/images/BeamNG.cad/mochi-johnson-valley.webp");
+  --tile-focus: center 54%;
+}
+
+.tile[data-section="construction"]::after{
+  background: linear-gradient(180deg, rgba(2, 6, 16, 0.4), rgba(2, 6, 16, 0.12) 55%, rgba(2, 6, 16, 0.78));
 }
 
 /* ===== CAD name block (flat rule + dimension frame) ===== */
